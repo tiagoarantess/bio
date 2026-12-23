@@ -2850,6 +2850,8 @@ class Component extends DCLogic {
   #lt-linha.vai{display:block}
   #lt-linha.vai i{animation:lt-fio .42s cubic-bezier(.6,0,.2,1) forwards}
   @keyframes lt-fio{to{width:100%}}
+  /* o support.js trava a altura em 100% da tela; aqui ela acompanha o texto, senão o botão de próximo capítulo cai no meio da leitura */
+  #dc-root,#dc-root>.sc-host{height:auto!important}
   #dc-root{transition:none}
   #dc-root.lt-sai{transition:transform .3s cubic-bezier(.6,0,.9,.4),opacity .3s;transform:translateX(-28%);opacity:0}
   #dc-root.lt-entra{transform:translateX(28%);opacity:0}
